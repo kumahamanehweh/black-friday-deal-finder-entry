@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Friday Ledger — Black Friday deals, checked today</title>
+<meta name="description" content="59 Black Friday and Cyber Monday deals, each with sale price, usual price, discount, verdict and the source it was read from. Prices checked Fri 27 Nov 2026.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday · Cyber Monday 2026</p>
+  <h1>The Friday Ledger</h1>
+  <p class="tagline">Every deal on this page was read and checked today — sale price, usual price, discount, and whether it is really a deal.</p>
+  <p class="dateline">Friday 27 November 2026 · <span id="checked-line">Prices checked today.</span></p>
+  <div class="stats" role="list">
+    <div role="listitem"><strong id="stat-deals">–</strong><span>deals</span></div>
+    <div role="listitem"><strong id="stat-stores">–</strong><span>stores</span></div>
+    <div role="listitem"><strong id="stat-groups">–</strong><span>categories</span></div>
+    <div role="listitem"><strong id="stat-newlows">–</strong><span>new lows</span></div>
+    <div role="listitem"><strong id="stat-saved">–</strong><span>total savings</span></div>
+  </div>
+</header>
+
+<main>
+  <section id="best-strip" class="best-strip" aria-label="Best deals">
+    <h2>Best of the board <span class="top-score-note">top deal score <strong id="top-score">–</strong>/100</span></h2>
+    <ol id="best-list"></ol>
+  </section>
+
+  <section id="controls" class="controls" aria-label="Search and filter deals">
+    <div class="control-row">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “airpods”, “kitchen”, “luggage”…" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="group"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="minoff"></select>
+      </label>
+      <label>Sort by
+        <select id="sort"></select>
+      </label>
+    </div>
+    <p class="result-count"><span id="result-count">–</span> · sorted by deal score by default · every price checked 27 Nov 2026</p>
+  </section>
+
+  <div id="board" class="board"></div>
+
+  <section class="method" aria-label="How the prices were checked">
+    <h2>How every price was checked</h2>
+    <p>Each deal on this board was read on <strong>Friday 27 November 2026</strong> from a deals source that names the store and the price — CNN Underscored's Black Friday list, TradingView / Benzinga's tech roundup, or Mashable's Black Friday list. The source is named on every deal, with the time it was read.</p>
+    <p>The “was” price is the one the source itself states: a list price, or the sale price plus the saving the source reports. No price was guessed, and no deal was added whose price could not be verified that day.</p>
+    <h3>What the verdicts mean</h3>
+    <ul>
+      <li><strong>New low</strong> — the lowest price ever seen for that product, according to the source.</li>
+      <li><strong>Strong deal</strong> — a deep cut, or the best price of the season.</li>
+      <li><strong>Routine sale</strong> — a small, honest cut. Worth knowing, not a headline.</li>
+    </ul>
+    <h3>Deal score (0–100)</h3>
+    <p>Discount depth (up to 50 points) + verdict (new low 30, strong 20, routine 5) + dollars saved (up to 20). The formula is in <code>verdict.js</code> and anyone can recompute it from the two prices and the verdict.</p>
+    <h3>Before you buy</h3>
+    <p>Prices move during Black Friday. The store link opens a search for the exact product at that store — if the price there no longer matches the one here, the deal has moved and the checkout price wins. Some deals need a code at checkout; the code is shown on the deal. Shipping and taxes are not included in the prices here.</p>
+    <p class="fine">The Friday Ledger is an independent roundup. It is not affiliated with any store named here, and store names are used only to say where the deal was found.</p>
+  </section>
+</main>
+
+<footer>
+  <p>The Friday Ledger · Black Friday 2026 · 59 deals checked 27 Nov 2026 · Sources: CNN Underscored, TradingView / Benzinga, Mashable.</p>
+  <noscript><p>Search, filters and sorting need JavaScript; the deal list itself is loaded by the scripts in this folder.</p></noscript>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
